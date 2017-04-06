@@ -1,2 +1,2 @@
 Seja bem vindo ao projeto de monitoramento de ativos e inconsistências em banco de dados relacionais (PostgreSQL, Oracle, DB2)
-![Projeto](https://drive.google.com/file/d/0ByMOhp2qDSQ5dWRmVUZPcmdndlk/view?usp=sharing)
+![](srv.databaseit.com.br/save2.png)
